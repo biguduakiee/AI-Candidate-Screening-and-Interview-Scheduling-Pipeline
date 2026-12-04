@@ -6,11 +6,11 @@ An automated first-round screening workflow for recruiters, recruiting firms, an
 
 A single job post can bring in hundreds of applications. Recruiters then:
 
-• Open and read every CV by hand
-• Score candidates inconsistently, because the 5th CV gets more attention than the 95th
-• Write the same invitation and decline emails again and again
-• Update tracking sheets manually
-• Lose good candidates who accept other offers while waiting for a reply
+Open and read every CV by hand
+Score candidates inconsistently, because the 5th CV gets more attention than the 95th
+Write the same invitation and decline emails again and again
+Update tracking sheets manually
+Lose good candidates who accept other offers while waiting for a reply
 
 **The solution**
 
@@ -18,16 +18,16 @@ Every application triggers the pipeline automatically. The CV is read, scored ag
 
 **Who it is for**
 
-• Recruiters and recruiting firms handling high application volumes
-• In-house HR teams running first-round screening
-• Hiring managers who need a consistent, auditable shortlist
+Recruiters and recruiting firms handling high application volumes
+In-house HR teams running first-round screening
+Hiring managers who need a consistent, auditable shortlist
 
 **Value delivered**
 
-• Faster replies to every applicant
-• Consistent scoring against one shared rubric
-• Less repetitive work: no manual CV reading for the first pass, no hand-written invitation or decline emails, no manual logging
-• An audit trail of every candidate, score, and decision
+ Faster replies to every applicant
+ Consistent scoring against one shared rubric
+ Less repetitive work: no manual CV reading for the first pass, no hand-written invitation or decline emails, no manual logging
+ An audit trail of every candidate, score, and decision
 
 **How it works**
 
