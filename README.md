@@ -46,29 +46,29 @@ Every application triggers the pipeline automatically. The CV is read, scored ag
     
 **Tech Stack**
 
-Make	Automation platform
-Webhook	Intake trigger
-PDF.co API (through Make's HTTP module)	CV text extraction
-Notion + MCP	Live job requirements and rubric
-Google Gemini AI	CV scoring
-Google Sheets	Candidate log
-Gmail	Candidate and recruiter emails
+- Make	Automation platform
+- Webhook	Intake trigger
+- PDF.co API (through Make's HTTP module)	CV text extraction
+- Notion + MCP	Live job requirements and rubric
+- Google Gemini AI	CV scoring
+- Google Sheets	Candidate log
+- Gmail	Candidate and recruiter emails
 
 **Scoring Rubric (Example)**
 
-Criterion	Points
-Relevant experience	40
-Written communication and CV presentation	20
-Tools and technical skills	20
-Education and training	10
-Clear career progression	10
-Total	100
+- Criterion	Points
+- Relevant experience	40
+- Written communication and CV presentation	20
+- Tools and technical skills	20
+- Education and training	10
+- Clear career progression	10
+- Total	100
 
 **Score and Action**
 
-75 and above	Interview invitation
-50–74	Manual review by a recruiter
-Below 50	Polite decline
+- 75 and above	Interview invitation
+- 50–74	Manual review by a recruiter
+- Below 50	Polite decline
 
 Because the rubric lives in Notion, HR can change the criteria without editing the scenario.
 
@@ -93,13 +93,14 @@ Because the rubric lives in Notion, HR can change the criteria without editing t
 9. Test, then Activate: Send a test application, check the run in History, and switch the scenario on.
 
 **Example Test Request**
+
 curl -X POST "YOUR_WEBHOOK_URL" \
 -H "Content-Type: application/json" \
 -d '{"name":"Test Candidate","email":"you@example.com","job_title":"Your Job Title","cv_url":"https://example.com/cv.pdf"}'
 
 **Error Handling**
-The two modules most likely to fail, PDF.co and Gemini, each have an error route that emails the recruiter the candidate details and the error message, then skips that bundle.
-No applicant is silently lost, and the scenario is not switched off by repeated failures.
+- The two modules most likely to fail, PDF.co and Gemini, each have an error route that emails the recruiter the candidate details and the error message, then skips that bundle.
+- No applicant is silently lost, and the scenario is not switched off by repeated failures.
 
 **Limitations and Responsible Use**
 
